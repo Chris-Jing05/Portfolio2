@@ -54,7 +54,7 @@ export const profile: Profile = {
   heroVideo: null,
 
   // ✏️ Your production URL (used in sitemap + social previews).
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://chrisjing.ca",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.chrisjing.ca",
 
   seo: {
     title: "Chris Jing — Digital Marketing & Creative Portfolio",
