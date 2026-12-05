@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- ✏️ Favicon placeholder: replace the letter with your initial. -->
+  <rect width="64" height="64" fill="#171717"/>
+  <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="38" fill="#F5F4F0">Y</text>
+  <rect x="44" y="44" width="8" height="8" fill="#C8F560"/>
+</svg>

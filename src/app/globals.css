@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f5f4f0;
+  --color-ink: #171717;
+  --color-muted: #737373;
+  --color-accent: #c8f560;
+  --color-line: #d9d9d9;
+  --color-stone: #e7e4dc;
+  --color-ink-soft: #262626;
+  --color-night: #0e0f13;
+  --color-card: #1b1d22;
+  --color-pink: #e58cc0;
+  --color-violet: #9b3de0;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-inter-tight), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+    .intro-bg {
+      animation-delay: 0s !important;
+    }
+  }
+  body {
+    /* Dark base the content fades in on before the background arrives (see .intro-bg). */
+    background: #0d0a12;
+    color: #f5f5f5;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid #f5f5f5;
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-accent);
+  }
+}
+
+@utility container-x {
+  width: 100%;
+  margin-inline: auto;
+  max-width: 1440px;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+
+@utility text-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+}
+
+@utility eyebrow {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility bg-scene {
+  background: linear-gradient(
+    160deg,
+    #e4dcea 0%,
+    #dcbcd6 22%,
+    #d293bd 42%,
+    #c96ba5 60%,
+    #b84cb8 78%,
+    #8f25d8 92%,
+    #6f1ad6 100%
+  );
+}
+
+@utility fold {
+  position: absolute;
+  top: -40vh;
+  height: 180vh;
+  border-radius: 9999px;
+  transform: rotate(22deg);
+  filter: blur(6px);
+}
+
+@utility grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@utility gradient-text {
+  background: linear-gradient(90deg, #ffd6ec, #e58cc0 45%, #b98aff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility divider {
+  height: 1px;
+  border: 0;
+  background: linear-gradient(90deg, transparent, rgba(229, 140, 192, 0.45), rgba(155, 61, 224, 0.45), transparent);
+}
+
+/* Opening sequence: the page content fades in first (app/template.tsx), then the background. */
+@keyframes intro-bg {
+  from {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.intro-bg {
+  opacity: 0;
+}
+.intro-bg[data-ready] {
+  animation: intro-bg 1.8s var(--ease-editorial) 0.7s both;
+}

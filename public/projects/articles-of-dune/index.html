@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <div class="animation" id="ani">
+        <div class="animationContent">
+            <img src="imgs/logo.jpg" alt="logo" class="animationLogo">
+            <h1 class="animationText">Articles of Dune</h1>
+        </div>
+    </div>
+    <div class="video">
+        <header>
+            <nav>
+                <button>
+                    <a href="#articles">
+                        Articles
+                    </a>
+                </button>
+                <a href="index.html">
+                    <img src="imgs/logo.jpg" alt="logo" class="logo">
+                </a>
+            </nav>
+        </header>
+        <video autoplay loop muted plays-inline class="backgroundVideo">
+            <source src="videos/video.mp4" type="video/mp4">
+
+        </video>
+        <div class="videoContent">
+            <h1 class="hide2" id="title">Articles of Dune</h1>
+                <p class="hide2" id="introtext">
+                    Welcome to Articles of Dune, where we will explore the history, characters and story behind Frank Herbert's masterpiece Dune.
+                </p>
+                <a class="hide2" id="button" href="#learnMore">Learn More</a>
+            
+        </div>
+    </div>
+    <div class="contentMain">
+        <div class="display" id="learnMore">
+            <div class="textRight">
+                <h2 class="displayTitle">Articles of Dune</h2>
+                <p class="displaySubtext">
+                    Frank Herbert's Dune, first published in 1965, is a landmark in science fiction, blending politics, ecology, religion, and philosophy into a sweeping interstellar epic.
+                    <br> <br> Set on the desert planet Arrakis—home to the valuable spice melange—Dune follows Paul Atreides, heir to House Atreides, as his family is betrayed and he rises to power among the native Fremen.
+                    <br> <br> Inspired by Herbert's interest in environmentalism and power structures, the novel explores themes of destiny, empire, and human survival. With its richly layered world and complex characters, Dune not only reshaped science fiction literature but also laid the groundwork for future epics in film and storytelling.
+                </p>
+            </div>
+            <div class="galleryContainer">
+                <div class="gallery">
+                    <img src="imgs/DUNE_Cover_DefVersion_2000.jpg" alt="image1" id="image1">
+                    <img src="imgs/coverart.jpg" alt="image2" id="image2">
+                    <img src="imgs/movieart.jpg" alt="image3" id="image3">
+                </div>
+            </div>
+
+        </div>
+        <h2 id="articles">Articles</h2>
+        <div class="articles">
+            <a class="aArticle" href="characters.html">
+                <div class="articleCard img1">
+                    <div class="articleText">
+                        <div class="box">ARTICLE</div>
+                        <h3>Characters of Dune</h3>
+                    </div>
+                </div>
+            </a>
+            <a class="aArticle" href="story.html">
+                <div class="articleCard img2">
+                    <div class="articleText">
+                        <div class="box">ARTICLE</div>
+                        <h3>Story of Dune</h3>
+                    </div>
+                </div>
+            </a>
+            <a class="aArticle" href="adaptation.html">
+                <div class="articleCard img3">
+                    <div class=articleText>
+                        <div class="box">ARTICLE</div>
+                        <h3>Adaptations of Dune</h3>
+                    </div>
+                </div>
+            </a>
+            <a class="aArticle" href="frankHerbert.html">
+                <div class="articleCard img4">
+                    <div class="articleText">
+                        <div class="box">ARTICLE</div>
+                        <h3>Author of Dune</h3>
+                    </div>
+                </div>
+            </a>
+
+        </div>
+    </div>
+    
+</body>
+<footer>
+
+</footer>
+<script src="scripts/script_index.js"></script>
+<script src="scripts/slides.js"></script>
+</html>
