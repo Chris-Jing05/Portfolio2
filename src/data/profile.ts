@@ -54,7 +54,7 @@ export const profile: Profile = {
   heroVideo: null,
 
   // ✏️ Your production URL (used in sitemap + social previews).
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://your-domain.vercel.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://chrisjing.ca",
 
   seo: {
     title: "Chris Jing — Digital Marketing & Creative Portfolio",
