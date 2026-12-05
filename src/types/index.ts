@@ -31,8 +31,6 @@ export type Profile = {
   professionalInterests: string[];
   personalInterests: string[];
   socials: SocialLink[];
-  /** Path inside /public, e.g. "/resume/resume.pdf" */
-  resumePath: string;
   /** Leave as null to show a CSS placeholder */
   portrait: string | null;
   /** Hero media: an image path, an MP4 path, or null for the placeholder */

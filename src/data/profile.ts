@@ -44,8 +44,6 @@ export const profile: Profile = {
     { label: "GitHub", handle: "Chris-Jing05", href: "https://github.com/Chris-Jing05" },
   ],
 
-  // ✏️ Drop your CV into /public/resume/ and keep this filename (or update it).
-  resumePath: "/resume/resume.pdf",
 
   // ✏️ Set to e.g. "/images/portrait.jpg" once you've added your photo to /public/images/
   portrait: "/images/headshot.jpg",
